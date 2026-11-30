@@ -1,0 +1,17 @@
+---
+title: Choose whether the activation code gates only IAP features or Supabase features too, and write it down
+status: todo
+priority: auto
+start: 2027-03-31
+due: 2027-04-02
+estimate: 1
+tags:
+  - business
+  - decision
+depends: []
+subtasks: []
+source: ai
+done_at: null
+created: 2026-11-30T19:45:27.710Z
+---
+Open decision from the context file.

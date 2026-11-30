@@ -1,0 +1,94 @@
+Study Plan & Research Proposal
+Alessandro Cocurullo — MSc Design & Engineering, Politecnico di Milano; double-degree student, Tongji University (Advanced Industrial Design)
+
+Disclaimer: some of the text review and contents of this research proposal were drafted using AI tools, and edited afterwards.
+
+Competence Appraisal
+My name is Alessandro Cocurullo, I’m 23 years old Master's student in Design & Engineering (D&E) at Politecnico di Milano, Italy, and a double-degree candidate at Tongji University. In my curriculum, relevant courses include Additive Manufacturing (Prof. B. M. Colosimo), mechanical design, rigid-body mechanics and semiotics, which gave me a comprehensive understanding of all the aspects of design - as per the school’s study plan and intent. I recognize my strengths and capabilities as follow:
+Knowledge of manufacturing processes. I have studied the main additive processes (FDM, VP, BJ, L-PBF, EBM, DED and more) and their cost and value models. In addition, I had classes and I am personally interested in all other manufacturing processes. This lets me compare manufacturing routes critically.
+Hands-on making and general prototyping. I prototype a lot physically, using wood, metal and various 3D printing technologies. Throughout the years, this gave me first-hand experience of material behaviour, failure, manufacturability and more, allowing me to better understand real life scenarios. I also tried to design electronics and software for some personal projects, but still fall a bit behind on these two aspects - but definitely want to improve and follow up. 
+Fluid and mechanical design. I ran various fluid and mechanical simulations for various project works throughout my studies, giving me an insight in making real life products and applications. Even if these studies only scratched the surface, I reckon they made me understand design from a different perspective.
+
+
+
+
+
+
+
+
+
+Research Focus
+Provisional title. Solarpunk Design Method for Self-Sustaining Local Production and Digital Manufacturing
+My research interest is how digital manufacturing can support self-sustaining ways of living. “Solarpunk” offers a vision of renewable energy, local making, repair and ecological regeneration, but it is defined mostly through values and imagery, which makes it hard to use as a design requirement. Through this thesis, I want to build an operational definition from design, engineering, hardware and literature, derive a design method from it, and test the method by designing a real life product.
+Research question → How can solarpunk (or the new definition, given after the first research phase) be defined and used as an operational design concept, and what design method derived from that definition can guide the creation of self-sustaining spaces, products and processes?
+Definition. How do design, engineering, hardware and literature define and use "solarpunk" and its neighbouring terms, and where do those definitions stop being usable as design requirements, but rather function as literary and visual intermediaries for an idea?
+Terminology. Which definition or reframing stays faithful to the movement's values and is precise enough to guide design decisions and be measured? This being, is solarpunk really the definition of itself, or can it be reframed to better convey the concepts and values it holds when referring to design and engineering?
+Method. What structure (principles, stages, criteria) lets a designer apply that definition at the scale of a space, a product and a process?
+Demonstration. Does designing a locally manufactured hydroponic system with the method give measurably and perceptibly different results from a conventional commercial hydroponic kit? This fourth point can be changed after research and literature review if a better applicable example is found, or this example doesn't hold a significant value or meaning to demonstrate the method or concept.
+
+
+
+
+
+
+
+
+Current State of Research
+In the sources collected so far, solarpunk is defined through values and imagery, distributed manufacturing is studied mainly as an environmental question, and food systems are treated separately, so no source links them into a design method. Here, I try to synthetize and collect a small batch of the information I already gathered to better present a picture of what will be the first part of my thesis research. 
+Relevant theories
+Solarpunk as a concept. Flynn (2014) names ingenuity, generativity, independence and community, with decentralised renewables and creative reuse. The 2019 Solarpunk Manifesto frames it as fiction, art and activism. Williams (2019) reads it as a way of imagining energy infrastructure, with "solarity" as a social form. Gillam (2023) argues for it as a practical programme, not only a literary genre.
+Design theory behind it. Illich (1973) distinguishes tools that empower users from tools that make them dependent, which is the basis of the conviviality dimension. Schumacher (1973) gives appropriate, right-sized technology. Papanek (1971) gives responsible product design. Manzini (2015) gives design for local, collaborative social innovation. Escobar (2018) gives place-based, autonomous design. These are all interpretations given throughout history, and will be relevant to see how concepts in design and technology have changed and to predict how they might in the solar-punk interpretation. 
+Semiotics of products. How objects and spaces signal sustainability, and when that signalling becomes ornament or greenwashing. The information is mainly gathered from standard semiotic theory, for example Krippendorff, Eco, Barthes, Baudrillard, Latour (Gaia).
+Latest findings
+Critique of solarpunk. Rivero-Vadillo (2022) criticises its faith in technology from a degrowth view, and Gerola and Robaey (2024) show how elites capture its imagery. 
+Solarpunk in practice. Reina-Rozo et al. (2024) turn it into community-built energy prototypes. Voto (2024) writes a solarpunk architectural manifesto and tests it on case studies, a structure close to this thesis. 
+Distributed manufacturing and sustainability. Ford and Despeisse (2016) review the benefits and limits of additive manufacturing, Despeisse et al. (2017) set a research agenda for repair and closed loops, and Kohtala (2015) separates evidence from hype in fab labs and makerspaces. Gershenfeld et al. (2017), the Fab City white paper (2016) and Bauwens, Kostakis and Pazaitis (2019) give the models of local production and "design global, manufacture local".
+Energy and materials. MacKay (2008) and Low-Tech Magazine give the energy accounting, Bihouix (2020) the limits of "green" technology, and the Ellen MacArthur Foundation (2013) the circular-economy framing.
+Local production in practice. WASP's maker economy and the Shamballa eco-village are relevant precedents for local, low-cost, natural-material production. 
+Food, energy and water. systems like hydroponics are to be studied to expand the scope of the research to a broader application field.
+Knowledge gaps and research opportunity
+No operational definition. Existing definitions give values, not requirements a designer can test.
+Few design and engineering sources. Most solarpunk scholarship is literary or from the energy humanities.
+Machines and products are studied apart from what they sustain. Distributed-manufacturing studies assess printers and printed objects, but not a local manufacturing capability together with the food and energy it supports as one designed system.
+Legibility is under-studied. How people read the sustainability of a product from its form is rarely treated as a design dimension.
+This research addresses the gaps by proposing an operational definition, building a method from it, and testing the method on a locally manufactured hydroponic system.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Timetable
+The plan covers the exchange study at Tongji University and the research plan for the Tongji Master's degree. Durations of phases will be adapted to the official exchange calendar and to my Tongji supervisor's guidance.
+Period
+Exchange study at Tongji
+Thesis research and product
+Before arrival (2–3 months)
+Supervisor selection and contact; choice of courses in research methods, design theory, sustainability and materials (if I find availability - a study plan is being chosen right now from the list of courses we were given)
+Literature review and information collection,  draft definition.
+Months 1–2
+Settling in; first courses; meetings with the supervisor to confirm question, scope and methods
+Final proposal; method version 0; plan the measurement setup and validation 
+Months 3–5
+Core courses and seminars; design studios and maker communities
+Baseline assessment: set up and run of the case study product and tests.
+Months 6–8
+Remaining coursework; mid-term review with the supervisor
+Design the product or system with the method; prototype and iterate.
+Months 9–10
+Completion of the exchange; presentation of interim results
+Further trial on the design; interviews; test; comparison with the baseline
+Months 11 onwards
+Return and thesis completion under joint supervision
+Refine the method; release bill of materials, build files and assembly guide; thesis writing and defence preparation, open sourcing and data collection from external users.
+
+
