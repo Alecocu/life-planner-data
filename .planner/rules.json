@@ -1,0 +1,30 @@
+[
+  {
+    "id": "r-overdue",
+    "on": true,
+    "type": "overdue",
+    "arg": null,
+    "set": 1
+  },
+  {
+    "id": "r-due1",
+    "on": true,
+    "type": "dueWithin",
+    "arg": 1,
+    "set": 1
+  },
+  {
+    "id": "r-blocks",
+    "on": false,
+    "type": "blocks",
+    "arg": 2,
+    "set": 1
+  },
+  {
+    "id": "r-nodue",
+    "on": true,
+    "type": "noDue",
+    "arg": null,
+    "set": 3
+  }
+]
