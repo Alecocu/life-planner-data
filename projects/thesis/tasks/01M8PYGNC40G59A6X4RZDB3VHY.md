@@ -2,8 +2,8 @@
 title: Build a concept matrix of sources against definitions, values and requirement-readiness
 status: todo
 priority: auto
-start: 2027-03-04
-due: 2027-03-11
+start: 2027-03-20
+due: 2027-03-27
 estimate: 2
 tags:
   - synthesis
