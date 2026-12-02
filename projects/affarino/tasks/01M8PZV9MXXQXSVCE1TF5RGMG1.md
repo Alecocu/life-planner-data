@@ -2,8 +2,8 @@
 title: 3D-print enclosure v1 and check the fit with the real board
 status: todo
 priority: auto
-start: 2027-03-24
-due: 2027-03-26
+start: 2027-04-22
+due: 2027-04-24
 estimate: 1.5
 tags:
   - hardware

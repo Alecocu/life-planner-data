@@ -2,8 +2,8 @@
 title: Read selected semiotics texts and write one page on how products signal sustainability
 status: todo
 priority: auto
-start: 2027-02-05
-due: 2027-02-12
+start: 2027-02-06
+due: 2027-02-13
 estimate: 2
 tags:
   - reading

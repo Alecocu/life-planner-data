@@ -2,8 +2,8 @@
 title: Finalise product placement on the routed board and run DRC to zero errors
 status: todo
 priority: auto
-start: 2026-12-25
-due: 2026-12-30
+start: 2027-01-04
+due: 2027-01-09
 estimate: 2
 tags:
   - hardware

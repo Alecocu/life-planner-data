@@ -2,7 +2,7 @@
 title: Affarino
 status: active
 color: mint
-star: false
+star: true
 schedule:
   mode: open
   hours: 3

@@ -2,8 +2,8 @@
 title: Choose whether the activation code gates only IAP features or Supabase features too, and write it down
 status: todo
 priority: auto
-start: 2027-03-31
-due: 2027-04-02
+start: 2027-05-01
+due: 2027-05-03
 estimate: 1
 tags:
   - business

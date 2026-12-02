@@ -2,8 +2,8 @@
 title: Record a 10-second mic clip on the XIAO and confirm clean playback on a laptop
 status: todo
 priority: auto
-start: 2027-01-11
-due: 2027-01-15
+start: 2027-01-25
+due: 2027-01-29
 estimate: 2
 tags:
   - firmware
