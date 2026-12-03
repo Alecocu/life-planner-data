@@ -1,5 +1,5 @@
 ---
-title: Read some apges
+title: Read some pages
 kind: build
 area: null
 color: sky
