@@ -2,8 +2,8 @@
 title: Replan the next phase (final proposal, method v0) with the planner
 status: todo
 priority: auto
-start: 2027-06-07
-due: 2027-06-08
+start: 2027-06-08
+due: 2027-06-09
 estimate: 0.5
 tags:
   - planning

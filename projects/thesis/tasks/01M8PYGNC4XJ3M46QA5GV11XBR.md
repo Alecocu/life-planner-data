@@ -2,8 +2,8 @@
 title: Read the four solarpunk definition sources and write a half-page note on each
 status: todo
 priority: auto
-start: 2027-01-01
-due: 2027-01-08
+start: 2027-01-02
+due: 2027-01-09
 estimate: 2
 tags:
   - reading

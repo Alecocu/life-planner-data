@@ -2,8 +2,8 @@
 title: Read the six distributed-manufacturing sources and note evidence versus hype for each
 status: todo
 priority: auto
-start: 2027-02-14
-due: 2027-02-23
+start: 2027-02-15
+due: 2027-02-24
 estimate: 3
 tags:
   - reading

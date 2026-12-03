@@ -2,8 +2,8 @@
 title: Make 8–10 review slides and send the draft to the supervisor(s)
 status: doing
 priority: auto
-start: 2027-05-24
-due: 2027-05-31
+start: 2027-05-25
+due: 2027-06-01
 estimate: 2
 tags:
   - review

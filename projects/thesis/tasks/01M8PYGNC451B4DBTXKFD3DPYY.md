@@ -2,8 +2,8 @@
 title: Run the protocol searches and add at least 8 new design and engineering sources to the library
 status: todo
 priority: auto
-start: 2027-03-04
-due: 2027-03-11
+start: 2027-03-05
+due: 2027-03-12
 estimate: 2
 tags:
   - sources

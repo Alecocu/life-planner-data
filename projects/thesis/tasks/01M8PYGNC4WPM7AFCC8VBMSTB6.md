@@ -2,22 +2,22 @@
 title: Email the Tongji supervisor to confirm the first literature review date and expected format
 status: todo
 priority: auto
-start: 2026-12-02
-due: 2026-12-03
+start: 2026-12-03
+due: 2026-12-04
 estimate: 0.5
 tags:
   - admin
   - supervisor
 depends: []
 subtasks:
-  - id: 01M8PY1WDQQ5WZVKY919722CMK
-    title: Ask for the exact date, length and format (document, slides or both)
+  - id: 01M8WNZ46BSMKWK9528A5ZJJZP
+    title: Draft the email asking for the literature review date and format
     done: false
-    estimate: 0.25
-  - id: 01M8PY1WDRNJF2M9V8YGY6WRAV
-    title: Send the email and note the answer in the project
+    estimate: 0
+  - id: 01M8WNZ46BHAY43CB1473ESRN2
+    title: Send it and note the reply in project notes
     done: false
-    estimate: 0.25
+    estimate: 0
 source: ai
 done_at: null
 created: 2026-11-30T19:22:10.692Z
