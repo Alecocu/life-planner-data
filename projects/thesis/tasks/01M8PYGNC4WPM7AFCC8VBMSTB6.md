@@ -10,14 +10,14 @@ tags:
   - supervisor
 depends: []
 subtasks:
-  - id: 01M8WNZ46BSMKWK9528A5ZJJZP
-    title: Draft the email asking for the literature review date and format
+  - id: 01M8PY1WDQQ5WZVKY919722CMK
+    title: Ask for the exact date, length and format (document, slides or both)
     done: false
-    estimate: 0
-  - id: 01M8WNZ46BHAY43CB1473ESRN2
-    title: Send it and note the reply in project notes
+    estimate: 0.25
+  - id: 01M8PY1WDRNJF2M9V8YGY6WRAV
+    title: Send the email and note the answer in the project
     done: false
-    estimate: 0
+    estimate: 0.25
 source: ai
 done_at: null
 created: 2026-11-30T19:22:10.692Z
