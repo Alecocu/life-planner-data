@@ -2,8 +2,8 @@
 title: Shortlist 3 Italian co-supervisor candidates at PoliMi and send each a contact email
 status: doing
 priority: auto
-start: 2026-12-05
-due: 2026-12-11
+start: 2026-12-07
+due: 2026-12-13
 estimate: 1.5
 tags:
   - admin
