@@ -2,8 +2,8 @@
 title: Port the stand-in firmware to your board until a combined note reaches the phone
 status: todo
 priority: auto
-start: 2027-03-28
-due: 2027-04-04
+start: 2027-03-29
+due: 2027-04-05
 estimate: 3
 tags:
   - firmware

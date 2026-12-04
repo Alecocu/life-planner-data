@@ -2,8 +2,8 @@
 title: Verify the solarpunk, design-theory and semiotics sources from the AI research and file each as verified or not found
 status: todo
 priority: auto
-start: 2026-12-15
-due: 2026-12-22
+start: 2026-12-16
+due: 2026-12-23
 estimate: 2
 tags:
   - sources

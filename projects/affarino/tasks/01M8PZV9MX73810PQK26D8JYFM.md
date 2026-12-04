@@ -2,8 +2,8 @@
 title: Build three core components from theme.ts and document them in DESIGN_SYSTEM.md
 status: todo
 priority: auto
-start: 2027-02-23
-due: 2027-02-28
+start: 2027-02-24
+due: 2027-03-01
 estimate: 2
 tags:
   - app

@@ -2,8 +2,8 @@
 title: Turn the review feedback into a written action list
 status: todo
 priority: auto
-start: 2027-06-02
-due: 2027-06-07
+start: 2027-06-03
+due: 2027-06-08
 estimate: 1
 tags:
   - review
