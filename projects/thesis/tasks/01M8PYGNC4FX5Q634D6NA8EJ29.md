@@ -2,8 +2,8 @@
 title: Write review section 3 on distributed manufacturing, energy and food, about 1,500 words
 status: todo
 priority: auto
-start: 2027-04-28
-due: 2027-05-06
+start: 2027-04-29
+due: 2027-05-07
 estimate: 2.5
 tags:
   - writing
