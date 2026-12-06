@@ -1,6 +1,6 @@
 ---
 title: Choose OV5640 mounting (DVP breakout on a connector vs camera on the PCB) and write the decision in project notes
-status: todo
+status: done
 priority: auto
 start: 2026-12-06
 due: 2026-12-07
