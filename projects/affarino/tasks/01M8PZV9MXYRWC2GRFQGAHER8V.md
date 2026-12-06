@@ -2,8 +2,8 @@
 title: Hand-write a new Expo dev client app with working Supabase sign-in
 status: todo
 priority: auto
-start: 2027-02-10
-due: 2027-02-17
+start: 2027-02-12
+due: 2027-02-19
 estimate: 2.5
 tags:
   - app

@@ -2,8 +2,8 @@
 title: Hand-write a screen that receives and lists notes from the device over BLE
 status: todo
 priority: auto
-start: 2027-03-02
-due: 2027-03-06
+start: 2027-03-04
+due: 2027-03-08
 estimate: 2.5
 tags:
   - app

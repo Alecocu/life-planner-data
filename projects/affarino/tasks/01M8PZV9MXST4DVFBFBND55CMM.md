@@ -2,8 +2,8 @@
 title: Export gerbers and BOM and place the PCB order
 status: todo
 priority: auto
-start: 2027-03-20
-due: 2027-03-23
+start: 2027-03-22
+due: 2027-03-25
 estimate: 1.5
 tags:
   - hardware
