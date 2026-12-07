@@ -2,8 +2,8 @@
 title: Draft the thesis outline with chapter titles and a one-line aim for each
 status: todo
 priority: auto
-start: 2027-04-02
-due: 2027-04-08
+start: 2027-04-03
+due: 2027-04-09
 estimate: 1.5
 tags:
   - writing
