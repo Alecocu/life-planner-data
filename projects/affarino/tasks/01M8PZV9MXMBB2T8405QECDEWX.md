@@ -2,8 +2,8 @@
 title: Get the schematic checked by a separate Claude instance and resolve every finding
 status: todo
 priority: auto
-start: 2026-12-18
-due: 2026-12-20
+start: 2026-12-19
+due: 2026-12-21
 estimate: 1.5
 tags:
   - hardware
