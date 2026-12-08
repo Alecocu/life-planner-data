@@ -2,8 +2,8 @@
 title: Write review section 2 on design theory and product semiotics, about 1,500 words
 status: todo
 priority: auto
-start: 2027-04-19
-due: 2027-04-30
+start: 2027-04-20
+due: 2027-05-01
 estimate: 2.5
 tags:
   - writing

@@ -2,8 +2,8 @@
 title: Set up a reference library with six theme folders and a reading-status tag
 status: todo
 priority: auto
-start: 2026-12-16
-due: 2026-12-18
+start: 2026-12-17
+due: 2026-12-19
 estimate: 1
 tags:
   - setup

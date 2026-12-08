@@ -2,8 +2,8 @@
 title: Read selected chapters of Manzini 2015 and Escobar 2018 and note their local and autonomous design principles
 status: todo
 priority: auto
-start: 2027-02-03
-due: 2027-02-10
+start: 2027-02-04
+due: 2027-02-11
 estimate: 2
 tags:
   - reading
