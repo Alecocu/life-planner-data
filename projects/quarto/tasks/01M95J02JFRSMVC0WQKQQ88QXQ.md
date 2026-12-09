@@ -1,6 +1,6 @@
 ---
 title: Measure the game's effective dimensions and write down the inner box size
-status: todo
+status: done
 priority: auto
 start: 2026-12-07
 due: 2026-12-08

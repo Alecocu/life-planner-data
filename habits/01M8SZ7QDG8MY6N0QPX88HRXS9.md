@@ -2,7 +2,7 @@
 title: Riordina la vita
 kind: build
 area: null
-color: rose
+color: sand
 rule:
   freq: daily
   days: []
