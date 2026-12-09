@@ -1,6 +1,6 @@
 ---
 title: Compra scatola dai cinesi per trasloco
-status: todo
+status: done
 priority: auto
 start: 2026-12-09
 due: 2026-12-09

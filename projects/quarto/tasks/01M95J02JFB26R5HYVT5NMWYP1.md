@@ -3,7 +3,7 @@ title: Send the measured dimensions to the box company and request the matching 
 status: todo
 priority: auto
 start: 2026-12-08
-due: 2026-12-08
+due: 2026-12-13
 estimate: 0.5
 tags:
   - box

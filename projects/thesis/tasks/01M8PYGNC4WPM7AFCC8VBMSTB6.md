@@ -1,6 +1,6 @@
 ---
 title: Email the Tongji supervisor to confirm the first literature review date and expected format
-status: todo
+status: done
 priority: auto
 start: 2026-12-09
 due: 2026-12-10
