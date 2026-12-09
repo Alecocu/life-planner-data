@@ -2,8 +2,8 @@
 title: Read 5 food-system and hydroponics sources and write a one-page note on local production
 status: todo
 priority: auto
-start: 2027-03-18
-due: 2027-03-26
+start: 2027-03-19
+due: 2027-03-27
 estimate: 2.5
 tags:
   - reading
