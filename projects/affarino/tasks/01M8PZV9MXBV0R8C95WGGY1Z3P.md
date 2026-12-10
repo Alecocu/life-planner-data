@@ -2,8 +2,8 @@
 title: Double-check the full schematic sheet by sheet and log any open issues
 status: todo
 priority: auto
-start: 2026-12-13
-due: 2026-12-18
+start: 2026-12-14
+due: 2026-12-19
 estimate: 2
 tags:
   - hardware
