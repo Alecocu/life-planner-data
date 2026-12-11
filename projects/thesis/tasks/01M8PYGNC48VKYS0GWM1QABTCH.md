@@ -2,8 +2,8 @@
 title: Write a half-page check on whether hydroponics stays the demonstration case
 status: todo
 priority: auto
-start: 2027-05-20
-due: 2027-05-22
+start: 2027-05-22
+due: 2027-05-24
 estimate: 1
 tags:
   - writing

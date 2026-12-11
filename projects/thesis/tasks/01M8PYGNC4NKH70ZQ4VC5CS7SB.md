@@ -2,8 +2,8 @@
 title: Read the four critique and practice sources and write a half-page note on each
 status: todo
 priority: auto
-start: 2027-01-16
-due: 2027-01-23
+start: 2027-01-18
+due: 2027-01-25
 estimate: 2
 tags:
   - reading

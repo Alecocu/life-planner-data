@@ -2,8 +2,8 @@
 title: Draw the new board outline in KiCad 10 to the target enclosure size
 status: todo
 priority: auto
-start: 2026-12-23
-due: 2026-12-28
+start: 2026-12-24
+due: 2026-12-29
 estimate: 1.5
 tags:
   - hardware
