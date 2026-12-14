@@ -2,8 +2,8 @@
 title: Send the measured dimensions to the box company and request the matching template
 status: todo
 priority: auto
-start: 2026-12-08
-due: 2026-12-13
+start: 2026-12-14
+due: 2026-12-19
 estimate: 0.5
 tags:
   - box

@@ -2,8 +2,8 @@
 title: Draft the rulebook text for winning conditions, variants and examples
 status: doing
 priority: auto
-start: 2026-12-11
-due: 2026-12-15
+start: 2026-12-16
+due: 2026-12-20
 estimate: 2
 tags:
   - rulebook

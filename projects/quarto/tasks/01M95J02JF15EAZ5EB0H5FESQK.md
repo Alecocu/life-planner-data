@@ -2,8 +2,8 @@
 title: Draft the rulebook text for setup, components and the turn sequence
 status: doing
 priority: auto
-start: 2026-12-09
-due: 2026-12-11
+start: 2026-12-15
+due: 2026-12-17
 estimate: 2
 tags:
   - rulebook

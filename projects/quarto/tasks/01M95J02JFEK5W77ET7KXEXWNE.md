@@ -2,8 +2,8 @@
 title: Count the piece boxes and magnets at home and list what's missing
 status: todo
 priority: auto
-start: 2026-12-08
-due: 2026-12-09
+start: 2026-12-14
+due: 2026-12-15
 estimate: 0.5
 tags:
   - pieces

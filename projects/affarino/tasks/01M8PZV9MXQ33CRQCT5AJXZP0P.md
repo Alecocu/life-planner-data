@@ -2,8 +2,8 @@
 title: Send one combined photo-plus-audio note from the XIAO to the phone over BLE
 status: todo
 priority: auto
-start: 2027-02-08
-due: 2027-02-15
+start: 2027-02-09
+due: 2027-02-16
 estimate: 3
 tags:
   - firmware
