@@ -2,8 +2,8 @@
 title: Send footprints and rough placement to Fable for population and routing
 status: todo
 priority: auto
-start: 2027-01-13
-due: 2027-01-14
+start: 2027-01-14
+due: 2027-01-15
 estimate: 0.5
 tags:
   - hardware

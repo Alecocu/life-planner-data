@@ -2,8 +2,8 @@
 title: Show notes in a react-force-graph 2D graph view
 status: todo
 priority: auto
-start: 2027-03-23
-due: 2027-03-28
+start: 2027-03-24
+due: 2027-03-29
 estimate: 2
 tags:
   - app
