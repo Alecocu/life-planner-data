@@ -2,8 +2,8 @@
 title: Calculate expected runtime from the measured currents and compare it to the 5-day target
 status: todo
 priority: auto
-start: 2027-04-23
-due: 2027-04-25
+start: 2027-04-24
+due: 2027-04-26
 estimate: 1
 tags:
   - firmware
