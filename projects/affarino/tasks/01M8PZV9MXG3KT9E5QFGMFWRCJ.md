@@ -2,8 +2,8 @@
 title: Get BLE advertising plus one read/write characteristic working on the XIAO per the protocol contract
 status: todo
 priority: auto
-start: 2027-01-26
-due: 2027-01-31
+start: 2027-01-27
+due: 2027-02-01
 estimate: 2
 tags:
   - firmware
