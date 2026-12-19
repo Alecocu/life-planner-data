@@ -2,8 +2,8 @@
 title: Shortlist 2–3 OV5640 modules with DVP explicitly confirmed and order one
 status: todo
 priority: auto
-start: 2027-01-24
-due: 2027-01-26
+start: 2027-01-25
+due: 2027-01-27
 estimate: 1
 tags:
   - hardware

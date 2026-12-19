@@ -2,8 +2,8 @@
 title: Build the character-level glitchy mixed-font title component
 status: todo
 priority: auto
-start: 2027-03-19
-due: 2027-03-25
+start: 2027-03-20
+due: 2027-03-26
 estimate: 2
 tags:
   - app
