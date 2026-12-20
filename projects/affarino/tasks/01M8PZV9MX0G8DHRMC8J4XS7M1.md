@@ -2,8 +2,8 @@
 title: Collect CNC quotes and order the machined enclosure
 status: todo
 priority: auto
-start: 2027-05-10
-due: 2027-05-15
+start: 2027-05-11
+due: 2027-05-16
 estimate: 1.5
 tags:
   - hardware
