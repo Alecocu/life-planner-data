@@ -2,8 +2,8 @@
 title: Read key chapters of Illich, Schumacher and Papanek and note one principle from each
 status: todo
 priority: auto
-start: 2027-01-31
-due: 2027-02-11
+start: 2027-01-27
+due: 2027-02-07
 estimate: 2.5
 tags:
   - reading
