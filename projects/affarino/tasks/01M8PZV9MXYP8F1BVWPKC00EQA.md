@@ -2,8 +2,8 @@
 title: Model enclosure v1 in CAD around the routed board
 status: todo
 priority: auto
-start: 2027-04-30
-due: 2027-05-07
+start: 2027-05-01
+due: 2027-05-08
 estimate: 3
 tags:
   - hardware
