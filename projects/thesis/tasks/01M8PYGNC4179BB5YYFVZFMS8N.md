@@ -2,8 +2,8 @@
 title: Read the energy and materials sources and list 5 accounting limits the method must respect
 status: todo
 priority: auto
-start: 2027-03-06
-due: 2027-03-13
+start: 2027-03-07
+due: 2027-03-14
 estimate: 2
 tags:
   - reading

@@ -2,8 +2,8 @@
 title: Assemble the review document and check every citation against the library
 status: todo
 priority: auto
-start: 2027-05-26
-due: 2027-06-02
+start: 2027-05-27
+due: 2027-06-03
 estimate: 2
 tags:
   - writing

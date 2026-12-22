@@ -2,8 +2,8 @@
 title: Sketch rough placement of all parts inside the new outline
 status: todo
 priority: auto
-start: 2027-01-15
-due: 2027-01-18
+start: 2027-01-16
+due: 2027-01-19
 estimate: 1.5
 tags:
   - hardware

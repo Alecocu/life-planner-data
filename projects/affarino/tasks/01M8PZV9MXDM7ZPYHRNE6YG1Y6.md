@@ -2,8 +2,8 @@
 title: Assign and verify a footprint for every part in the schematic
 status: todo
 priority: auto
-start: 2027-01-09
-due: 2027-01-14
+start: 2027-01-10
+due: 2027-01-15
 estimate: 2
 tags:
   - hardware
