@@ -2,8 +2,8 @@
 title: Write review section 1 on solarpunk definitions and critiques, about 1,500 words
 status: todo
 priority: auto
-start: 2027-04-16
-due: 2027-04-24
+start: 2027-04-17
+due: 2027-04-25
 estimate: 2.5
 tags:
   - writing

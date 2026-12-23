@@ -2,8 +2,8 @@
 title: Power up the first board and confirm every rail measures in spec
 status: todo
 priority: auto
-start: 2027-04-09
-due: 2027-04-13
+start: 2027-04-10
+due: 2027-04-14
 estimate: 1.5
 tags:
   - hardware

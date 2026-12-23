@@ -2,8 +2,8 @@
 title: Choose between a full app rebuild and keeping the alpha codebase, and note the choice
 status: todo
 priority: auto
-start: 2027-02-25
-due: 2027-02-25
+start: 2027-02-26
+due: 2027-02-26
 estimate: 0.5
 tags:
   - app

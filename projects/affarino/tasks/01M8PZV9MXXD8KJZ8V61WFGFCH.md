@@ -2,8 +2,8 @@
 title: Implement deep sleep with wake on the record button and measure sleep current
 status: todo
 priority: auto
-start: 2027-04-22
-due: 2027-04-28
+start: 2027-04-23
+due: 2027-04-29
 estimate: 2.5
 tags:
   - firmware

@@ -2,8 +2,8 @@
 title: Write operational definition v0 as 5–8 principles, each with a measurable criterion
 status: todo
 priority: auto
-start: 2027-05-16
-due: 2027-05-23
+start: 2027-05-17
+due: 2027-05-24
 estimate: 2
 tags:
   - writing
