@@ -2,8 +2,8 @@
 title: Ship a beta build via TestFlight and APK to two friends
 status: todo
 priority: auto
-start: 2027-05-23
-due: 2027-05-28
+start: 2027-05-24
+due: 2027-05-29
 estimate: 2
 tags:
   - app
