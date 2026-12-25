@@ -2,8 +2,8 @@
 title: Verify the manufacturing, energy and food sources from the AI research and file each as verified or not found
 status: todo
 priority: auto
-start: 2027-01-04
-due: 2027-01-10
+start: 2027-01-05
+due: 2027-01-11
 estimate: 1.5
 tags:
   - sources

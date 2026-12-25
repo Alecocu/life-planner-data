@@ -2,8 +2,8 @@
 title: Capture one OV5640 still on the XIAO and save it to serial or SD
 status: todo
 priority: auto
-start: 2027-02-08
-due: 2027-02-13
+start: 2027-02-09
+due: 2027-02-14
 estimate: 2
 tags:
   - firmware
