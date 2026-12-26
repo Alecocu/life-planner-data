@@ -2,8 +2,8 @@
 title: Finalise the Figma semantic tokens and export them to theme.ts
 status: todo
 priority: auto
-start: 2027-03-09
-due: 2027-03-14
+start: 2027-03-10
+due: 2027-03-15
 estimate: 2
 tags:
   - app
